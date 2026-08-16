@@ -1,0 +1,15 @@
+AERIA SPORT — WEB V5
+
+La estructura visual ya está lista. Solo faltan sus fotos reales, precios y datos finales.
+
+ARCHIVOS:
+- index.html: página principal.
+- assets/hero-aeria.jpg: imagen principal temporal/aprobada. Se puede reemplazar manteniendo el mismo nombre.
+- assets/logo-aeria.jpg: logo original.
+
+FOTOS A REEMPLAZAR:
+1. 4 fotos de categorías: Pádel, Training, Everyday, Nuevos.
+2. 6 fotos de productos destacados.
+3. 7 fotos para la tira de Instagram.
+
+Cuando me pasen las fotos originales, las coloco yo y dejo la web final sin necesidad de que editen código.
